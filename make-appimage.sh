@@ -14,8 +14,7 @@ export STARTUPWMCLASS=io.gitlab.adhami3310.Impression # Default to Wayland's wmc
 export GTK_CLASS_FIX=1
 
 # Trace and deploy all files and directories needed for the application (including binaries, libraries and others)
-quick-sharun /usr/bin/impression \
-             /usr/lib/libnss_mdns4_minimal.so*
+quick-sharun /usr/bin/impression
 
 # Turn AppDir into AppImage
 quick-sharun --make-appimage
